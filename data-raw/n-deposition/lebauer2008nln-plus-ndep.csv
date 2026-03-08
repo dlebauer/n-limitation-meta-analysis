@@ -1,0 +1,128 @@
+Reference,Site,Biome,,,,,,,,,,
+,,,Study name,latitude,longitude,wetNdep (g m-2 y-1),dryNdep,total,Ndep ref,ndep year,ndeplat,ndeplon
+,NPKSFR  ,Forest,Harrington 2001 NPKSFR,22.13,-159.63,,,,,,,
+(Herbert and Fownes 1995),  ,Forest,Herbert 1995,22.13,-159.63,,,,,,,
+(D'Antonio and Mack 2006),  ,Grassland,D'Antonio 2006,19.10,-155.55,,,,,,,
+(Vitousek and Farrington 1997),  ,Forest,"Vtiousek, PM 1997",19.95,-155.30,,,,,,,
+(Raich et al. 1997),a'a  ,Forest,Raich 1996 a'a,19.65,-155.27,,,,,,,
+,pahoehoe  ,Forest,Raich 1996 pahoehoe,19.68,-155.27,,,,,,,
+(Harrington et al. 2001),HVNP  ,Forest,Harrington 2001 HVNP,19.42,-155.25,0.09,,,,,,
+(Vitousek et al. 1993),OL  ,Forest,Vitousek 1993 OL,19.42,-155.25,0.09,,,,,,
+,PP  ,Forest,Vitousek 1993 PP,19.42,-155.25,0.09,,,,,,
+,TH  ,Forest,Vitousek 1993 TH,19.42,-155.25,0.09,,,NADP/NTN Site HI99,,,
+(Ares and Fownes 2001),F. uhdei ,Forest,Ares 2001 F. uhdei,19.00,-155.00,,,,,,,
+,mixed  ,Forest,Ares 2001 mixed,19.00,-155.00,,,,,,,
+(Gough and Hobbie 2003),  ,Tundra,"Gough, L 2003",68.63,-149.60,0.018,,,"NADP/NTN site AK01 65.2, -147.5",,65.16,-147.49
+(Haag 1974),A,Tundra,"Haag, RW 1973",69.00,-133.00,,,,,,,
+,B,Tundra,"Haag, RW 1973 a",69.00,-133.00,,,,,,,
+(Dukes et al. 2005),  ,Grassland,Dukes 2005,37.40,-122.23,,,,,,,
+(Turitzin 1982),  ,Grassland,Turtzin 1983,37.40,-122.23,,,,,,,
+(Miller and Tarrant 1983),  ,Forest,"Miller, RE 1983",45.82,-121.95,0.18,,,NADP/NTN OR98,1982-1985,45.56,-122.21
+(Koide et al. 1988),  ,Grassland,Koide 1988,37.22,-121.72,,,,,,,
+(Stegemoeller and Chappell 1990),  ,Forest,Stegemoeller 1990,46.00,-121.00,na,na,na,na,na,na,na
+,Moist  ,Tundra,Brooks 2003,35.02,-117.32,0.1,,,NADP/NTN CA67,2002-2005,34.07,-116.39
+(McMaster et al. 1982),  ,Desert,McMaster 1982,32.93,-116.62,0.1,,,NADP/NTN CA67,2002-2005,34.07,-116.39
+,Lac Marsh,Wetland,Thormann 1999 Lacustrine Marsh,54.17,-113.57,,,,,,,
+(Thormann and Bayley 1997),Bog  ,Wetland,Thormann 1999 Bog,54.68,-113.47,,,,,,,
+,Riv Marsh ,Wetland,Thormann 1999 Riverine Marsh,54.47,-113.38,,,,,,,
+,Lac Sedge,Wetland,Thormann 1999 Lacustrine Sedge fen,54.47,-113.32,,,,,,,
+,Riv Sedge,Wetland,Thormann 1999 Riverine Sedge Fen,54.47,-113.30,,,,,,,
+(Carpenter et al. 1990),  ,Grassland,"Carpenter, AT 1990",40.00,-108.00,0.1,,,NADP/NTN CO15,1985,40.58,-107.7
+(Reeder and McGinnies 1989),  ,Grassland,Reeder 1989,40.33333333,-107.05,0.1,,,NADP/NTN CO15,1985,40.58,-107.7
+,Zwarte Beek ,Wetland,Bowman 1993 dry,40.05,-105.59,0.5,,,NADP/NTN CO02,1991,40.05,-105.59
+(Bowman et al. 1993),Dry  ,Tundra,Bowman 1993 wet,40.00,-105.00,0.5,,,NADP/NTN CO02,1991,40.05,-105.59
+,Wet,Tundra,Bowman 1995 Dry,40.00,-105.00,0.5,,,NADP/NTN CO02,1991,40.05,-105.59
+(Bowman 1994),Dry  ,Tundra,Bowman 1995 Moist,40.00,-105.00,0.5,,,NADP/NTN CO02,1991,40.05,-105.59
+(Samuel and Hart 1998),  ,Grassland,Samuel 1998,41.13,-104.82,0.3,,,NADP/NTN CO22,1992-1996,40.85,-104.75
+(Hunt et al. 1988),Forest,Forest,Hunt 1988 forest,41.83,-104.75,0.22,,,NADP/NTN CO22,1982-1986,40.85,-104.75
+,Meadow,Grassland,Hunt 1988 meadow,41.83,-104.75,0.22,,,NADP/NTN CO22,1982-1986,40.85,-104.75
+,Prairie,Grassland,Hunt 1988 prairie,41.83,-104.75,0.22,,,NADP/NTN CO22,1982-1986,40.85,-104.75
+,,,Kirchner 1977,40.83,-104.75,,,,,,,
+(Gillen and Berg 1998),  ,Grassland,"Gillen, R 1998",36.45,-99.38,,,,,,,
+(Baer et al. 2003),  ,Grassland,Baer 2003,39.08,-96.58,0.54,,,NADP/NTN KS31,1994-1998,39.08,-96.58
+(Seastedt et al. 1991),Burned,Grassland,Seastedt 1991 burned,39.08,-96.58,0.44,,,NADP/NTN KS31,1983-1989,39.08,-96.58
+,Unburned,Grassland,Seastedt 1991 unburned,39.08,-96.58,0.44,,,NADP/NTN KS31,1983-1989,39.08,-96.58
+(Turner et al. 1997),LowBurn  ,Grassland,Turner 1997 LowBurn,39.08333333,-96.58333333,0.5,,,NADP/NTN KS31,1991-1995,39.08,-96.58
+,LowUnb  ,Grassland,Turner 1997 LowUnb,39.08333333,-96.58333333,0.5,,,NADP/NTN KS31,1991-1995,39.08,-96.58
+,UpBurn  ,Grassland,Turner 1997 UpBurn,39.08333333,-96.58333333,0.5,,,NADP/NTN KS31,1991-1995,39.08,-96.58
+,UpUnb  ,Grassland,Turner 1997 UpUnb,39.08333333,-96.58333333,0.5,,,NADP/NTN KS31,1991-1995,39.08,-96.58
+(Owensby et al. 1994),  ,Desert,Owensby 1994,39.05,-96.05,0.39,,,NADP/NTN KS31,1988-1992,39.08,-96.58
+(Ngai and Jefferies 2004),Fresh,Wetland,Ngai 2004 Freshwater,58.72,-94.43,,,,,,,
+,Salt  ,Wetland,Ngai 2004 Salt,58.72,-94.43,,,,,,,
+(Tilman 1984),  ,Grassland,Tilman 1984,45.40,-93.20,0.3,,,"NADP/NTN MN23, MN01 (recent values similar at both sites, used MN23 as estimate of 1983 values)",1983,46.24,-94.5
+(Camill et al. 2004), <3yr ,Grassland,"Camill, P 2004 <3yr",44.47,-93.13,0.52,,,NADP/NTN MN01,1997-2000,45.4,-93.2
+, >3yr ,Grassland,"Camill, P 2004 >3yr",44.47,-93.13,0.52,,,NADP/NTN MN01,1997-2000,45.4,-93.2
+(Campo and Vazquez-Yanes 2004),Old,Forest,Campo 2004 old,21.10,-89.28,,,,,,,
+,Young,Forest,Campo 2004 young,21.10,-89.28,,,,,,,
+(Goldberg and Miller 1990),  ,Grassland,"Goldberg, DE 1990",42.40,-85.57,0.77,,,NADP/NTN MI26,1984-1988,42.41,-85.39
+(Foster and Gross 1998),  ,Grassland,Foster 1998,42.40,-85.40,0.62,,,NADP/NTN MI26,1994-1998,42.41,-85.39
+(Foster and Morrison 2002),  ,Forest,"Foster, NW 2002",47.63,-83.38,,,,,,,
+(Wells 1970),  ,Forest,Wells 1970,34.00,-82.00,na,na,na,na,na,na,na
+(Tanner et al. 1992),  ,Forest,Tanner 1990,18.00,-77.00,,,,,,,
+(Henry et al. 1986),A  ,Tundra,Henry 1986 A,78.88,-75.92,,,,,,,
+,B  ,Tundra,Henry 1986 B,78.88,-75.92,,,,,,,
+,C  ,Tundra,Henry 1986 C,78.88,-75.92,,,,,,,
+(Mitchell et al. 2001),HF  ,Forest,Mitchell 2001 HF,43.98,-74.23,0.464,,,NADP/NTN NY98,1995-1999,44.4,-73.86
+,WL  ,Forest,Mitchell 2001 WL,43.98,-74.23,0.464,,,NADP/NTN NY98,1995-1999,44.4,-73.86
+(McNulty et al. 2005),  ,Forest,"McNulty, SG 2005",43.43,-72.45,0.4652,,,NADPNTN NH02,1984-1988,43.94,-71.7
+(Magill et al. 1996),  ,Forest,"Magill, A. H. 1996",44.87,-68.10,0.36,,,NADP/NTN ME09,1983-1987,45.49,-69.66
+(Guevara et al. 2000),  ,Desert,Guevara 2000,-33.75,-67.68,,,,,,,
+(Barger et al. 2002),  ,Grassland,Barger 2002,10.50,-67.00,,,,,,,
+(Semmartin and Oesterheld 2001),  ,Grassland,Semmartin 2001,-35.25,-57.75,,,,,,,
+(Davidson et al. 2004),  ,Forest,Davidson 2004,-2.98,-47.62,,,,,,,
+(Emmett et al. 1995),  ,Forest,Emmett 1995,53.20,-4.00,,,,,,,
+(Pilkington et al. 2005),  ,Wetland,Pilkington 2005,53.03,-3.15,,,1.64,,,,
+(Verhoeven and Schmitz 1991),Fen1,Wetland,Verhoeven 1991 Fen1,52.22,5.08,,,,,,,
+,Fen2  ,Wetland,Verhoeven 1991 Fen2,52.22,5.08,,,,,,,
+,Fen3  ,Wetland,Verhoeven 1991 Fen3,52.22,5.08,,,,,,,
+(Boeye et al. 1997),Buitengoor  ,Wetland,Boeye 1997 Goorken,51.32,5.12,,,,,,,
+,Wrakelberg  ,Grassland,Boeye 1997 Buitengoor,51.20,5.17,,,,,,,
+(Lammerts et al. 1999),2 yr ,Grassland,Lammerts 1999 2 yr,53.40,5.33,,,,,,,
+,37 yr ,Grassland,Lammerts 1999 37 yr,53.40,5.33,,,,,,,
+,6 yr ,Grassland,Lammerts 1999 6 yr,53.40,5.33,,,,,,,
+,80 yr ,Grassland,Lammerts 1999 80 yr,53.40,5.33,,,,,,,
+(Olde Venterink et al. 2001),C  ,Wetland,Olde Venterink 2001 C,51.53,5.42,,,,,,,
+,G  ,Wetland,Olde Venterink 2001 G,51.53,5.42,,,,,,,
+,H  ,Wetland,Olde Venterink 2001 H,51.53,5.42,,,,,,,
+,S  ,Wetland,Olde Venterink 2001 S,51.53,5.42,,,,,,,
+(van der Hoek et al.),Central  ,Wetland,van der Hoek 2004 Central,52.02,5.60,,,,,,,
+,Marginal,Wetland,van der Hoek 2004 marginal,52.02,5.60,,,,,,,
+(Bobbink 1991),Gerendal  ,Grassland,Bobbink 1991 Gerendal,50.85,5.90,,,,,,,
+(van Wijnen and Bakker 1999),Old,Wetland,Van Wijnen 1999 old,53.00,6.00,,,,,,,
+,Young,Wetland,Van Wijnen 1999 young,53.00,6.00,,,,,,,
+,Rundeven  ,Wetland,Limpens 2004 Rundeven,52.85,6.42,1.43,,,Limpens 2004,,,
+,Reigersplas ,Wetland,Limpens 2004 Reigersplas,52.83,6.45,0.66,,,Limpens 2004,,,
+,Goorken  ,Wetland,Boeye 1997 Zwarte Beek,57.02,7.00,,,,,,,
+(Van Duren et al. 1997),Drained,Wetland,Van Duren 1997 drained,57.02,7.00,,,,,,,
+,Wet,Wetland,Van Duren 1997 wet,57.02,7.00,,,,,,,
+, Switzerland ,Wetland,"Berendse, F 2001 Switzerland",47.22,7.05,,,,,,,
+(Limpens et al. 2004),Clara bog ,Wetland,Limpens 2004 Clara bog,53.32,7.60,0.46,,,Limpens 2004,,,
+(Gundersen 1998),  ,Forest,Gundersen 1998,56.48,8.40,2,,,,,,
+ (Sikstrom 2002),244,Forest,Sikstrom 2002 244,56.77,12.93,,,,,,,
+(Kenk and Fischer 1988),Pine  ,Forest,Kenk 1988 Pine,52.00,13.00,,,,,,,
+,Spruce  ,Forest,Kenk 1988 Spruce,52.00,13.00,,,,,,,
+,247,Forest,Sikstrom 2002 247,56.23,13.07,,,,,,,
+,246,Forest,Sikstrom 2002 246,56.25,13.10,,,,,,,
+(Nilsson and Wiklund 1992),  ,Forest,Nilsson 1992,56.55,13.22,,,,,,,
+(Aerts et al. 1992),Akhult Mire ,Wetland,Aerts 1992 Akhult Mire,57.08,14.50,0.8,,,aerts 1992,,,
+, Sweden ,Wetland,"Berendse, F 2001 Sweden",57.13,14.50,,,,,,,
+(Sikstrom 1997),183,Forest,Sikstrom 1997 183,58.17,14.83,,,,,,,
+(Tamm 1999),E40  ,Forest,Tamm 1999 E40,60.47,16.95,,,,,,,
+,Stordalen  ,Wetland,Aerts 1992 Stordalen,68.33,19.00,0.11,,,aerts 1992,,,
+,E55AN  ,Forest,Tamm 1999 E55AN,64.38,19.75,,,,,,,
+(Wassen et al. 1998),Floodplain  ,Wetland,Wassen 1998 Floodplain,53.00,23.00,,,,,,,
+,Moderate  ,Wetland,Wassen 1998 Moderate,53.00,23.00,,,,,,,
+,Rich1  ,Wetland,Wassen 1998 Rich1,53.00,23.00,,,,,,,
+,Rich2  ,Wetland,Wassen 1998 Rich2,53.00,23.00,,,,,,,
+(Snyman 2002),  ,Grassland,"Snyman, H.A. 2002",-28.83,26.25,,,,,,,
+(Fynn and O'Connor 2005),  ,Grassland,"Fynn, R. W. S. 2005",-30.40,29.40,,,,,,,
+(Berendse et al. 2001), Finland ,Wetland,"Berendse, F 2001 Finland",62.78,30.93,,,,,,,
+(Aydin and Uzun 2005),  ,Grassland,Aydin 2005,41.00,36.00,,,,,,,
+(Ludwig et al. 2001),Canopy,Grassland,Ludwig 2001 canopy,-4.48,37.00,,,,,,,
+,Grassland,Grassland,Ludwig 2001 grassland,-4.48,37.00,,,,,,,
+(Augustine et al. 2003),  ,Grassland,Augustine 2003,0.28,37.88,,,,,,,
+(Xu et al. 2004),  ,Grassland,Xu 2004,38.00,100.92,,,,,,,
+(Mirmanto et al. 1999),  ,Forest,Mirmanto 1999,-0.10,113.93,,,,,,,
+(Bennett and Adams 2001),  ,Grassland,Bennett 2001,-22.28,117.67,,,,,,,
+(Davis et al. 2004),Pole,Forest,Davis 2004 pole,-43.25,171.58,,,,,,,
+,Sapling,Forest,Davis 2004 sapling,-43.25,171.58,,,,,,,
